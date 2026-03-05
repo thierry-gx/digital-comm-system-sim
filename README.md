@@ -1,6 +1,6 @@
 # Digital Baseband Communication Link Simulator
 
-A complete software simulation of a digital baseband communication system written in MATLAB. This project was developed for the *Principles of Communications* course at Tongji University.
+A complete software simulation of a digital baseband communication system written in MATLAB. This project was developed for the *Principles of Communications* course at Tongji University. The project was completed in Fall Semester 2024-2025
 
 The simulation processes a continuous analog signal through a full Transmitter-Channel-Receiver chain, applying DSP techniques such as pulse shaping to mitigate Inter-Symbol Interference (ISI) and evaluating the performance under Additive White Gaussian Noise (AWGN).
 
